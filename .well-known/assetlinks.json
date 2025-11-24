@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sha8alny.shaghalny",
+      "sha256_cert_fingerprints": [
+        "C5:48:6B:D6:37:72:B3:C7:D2:5C:2A:47:41:73:7C:59:16:7B:CC:1E:DE:34:F8:D3:7A:0E:74:31:C1:BE:E8:4A",
+        "59:9A:3E:E6:0B:0B:1F:BC:57:A4:7E:E9:E7:9C:5B:7D:30:DD:39:5D:B0:6B:B1:AB:C0:CA:33:F1:5F:43:12:4C",
+        "14:AF:90:49:22:5C:DA:8C:2F:C8:70:E4:43:25:A6:49:74:88:52:F0:AE:2F:49:62:C3:17:FC:1F:91:7C:2D:CD",
+        "19:87:15:27:F8:D6:37:57:B7:09:B9:E9:CF:A7:68:08:2E:08:4C:B8:66:61:9B:98:9E:7C:7E:B2:34:17:45:88"
+      ]
+    }
+  }
+]
